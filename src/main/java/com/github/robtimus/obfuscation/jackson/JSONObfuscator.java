@@ -197,7 +197,7 @@ public abstract class JSONObfuscator extends Obfuscator {
         private final StringBuilder propertyPathsRepresentation;
 
         private CaseSensitivity defaultCaseSensitivity;
-        private Set<ValueType> defaultValueTypes;
+        private final Set<ValueType> defaultValueTypes;
 
         private String malformedJSONWarning;
 
